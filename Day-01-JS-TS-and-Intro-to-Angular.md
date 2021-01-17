@@ -2,7 +2,9 @@
 ### Projects:
 |     |     |
 | --- | --- |
-| [Fun With JS](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2001/Fun%20with%20JS) | Introduction to some javascript gotchas | 
+| [Fun With JS](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2001/fun-with-js) | Introduction to some javascript gotchas | 
+| [Fun with Node](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2001/fun-with-node) | Fun with nodejs & the typescript compiler |
+| [Hello Angular](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2001/hello-angular) | Our first angular app |
 
 ### Javascript types and gotchas
 * We have Convered the 7 types of javascript: boolean, number, string, object, function, null and undefined
