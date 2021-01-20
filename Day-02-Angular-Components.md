@@ -29,4 +29,16 @@
 * We have learned about [class.XXX] and [style.XXX] directives
 
 ### Exercise 1: Question App
-* The first exercise, described [here](https://github.com/kobi2294/Course-112020-Public-Angular/wiki/Exercises)
+* The first exercise, described [here](https://github.com/kobi2294/Course-0121-Public-Angular/wiki/Exercise-1---Practice-Angular-Binding)
+
+### Componantization of the notepad component
+* We agreed that writing full scale applications in one component is difficult to maintain, which is why angular was built to support multi-component applications
+* We created a `title` component that presents a title
+* We have used the `@Input` Decorator to add input properties that may be passed through the HTML
+* We saw how to feed `@Input` properties with "live" data through Binding and understood the flow of data through the `Input` properties
+* We used the `@Output` Directive and the `EventMitter<T>` class to create our own events and raise them in our components
+* We used the `(event)="action()"` Syntax to respond to an event in the container component
+* We used the `$event` keyword to access event data
+* We used `<ng-content>` to pass content into the component and present it in the template
+* We used `<ng-content select="css-selector">` to select pieces of content to present
+
