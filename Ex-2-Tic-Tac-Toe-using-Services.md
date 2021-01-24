@@ -25,4 +25,7 @@ Write a tic tac toe game where two players can play.
 * Create a grid of cells (hint: use nested *ngIf with `let i = index` to pass the indicies to the cells)
 * Present the result under the grid
 
+# Solution
+[Here](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2003/ex2-solution)
+
 
