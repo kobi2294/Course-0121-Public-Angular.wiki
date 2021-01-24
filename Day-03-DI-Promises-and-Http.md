@@ -1,9 +1,11 @@
 Day 03 - Dependency Injection, Promises and Http
 ### Projects
-| [fun-with-di](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2003/fun-with-di) | Deep dive into Dependency Injection in angular |
-| [fun-with-promises](https://github.com/kobi2294/Course-112020-Public-Angular/tree/main/Day%2003/fun-with-promises) | Introduction to promises in JS |
-| [ex2-solution]() | Solution of Exercise 2 - Tic Tac Toe |
-| [fun-with-http]() | Introduction to `HttpClient` |
+|     |     |
+| --- | --- |
+| [fun-with-di](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2003/fun-with-di) | Deep dive into Dependency Injection in angular |
+| [fun-with-promises](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2003/fun-with-promises) | Introduction to promises in JS |
+| [ex2-solution](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2003/ex2-solution) | Solution of Exercise 2 - Tic Tac Toe |
+| [fun-with-http](https://github.com/kobi2294/Course-0121-Public-Angular/tree/main/Day%2003/fun-with-http) | Introduction to `HttpClient` |
 
 ### Introduction to Dependency Injection 
 * We talked about the motivation to use a dependency injection infrastructure
